@@ -1,0 +1,8 @@
+# Raw Spotify exports & intermediate CSVs/JSONs
+**/*.csv
+**/*.json
+
+# Unencrypted data bundle & intermediate build
+dashboard_data.js
+dist/
+.staticrypt.json
